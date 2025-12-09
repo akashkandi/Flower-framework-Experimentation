@@ -35,9 +35,6 @@ FLOWER_CODE/
 └── README.md                   # This file
 ```
 
-## Features
-
-### ✅ Implemented
 
 1. **Federated Learning Framework**
    - Client-server architecture using Flower
